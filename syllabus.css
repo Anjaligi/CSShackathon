@@ -1,0 +1,150 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at center, #050910 0%, #000 100%);
+  font-family: 'Poppins', sans-serif;
+  perspective: 800px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* 🎊 BACKGROUND CONFETTI RAIN */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle, #ff5c7c 2px, transparent 2px),
+    radial-gradient(circle, #ffb86b 2px, transparent 2px),
+    radial-gradient(circle, #7ef0a6 2px, transparent 2px),
+    radial-gradient(circle, #7ad3ff 2px, transparent 2px),
+    radial-gradient(circle, #b08bff 2px, transparent 2px),
+    radial-gradient(circle, #ff7ad1 2px, transparent 2px);
+  background-repeat: repeat;
+  background-size: 200px 200px;
+  animation: confettiRain 10s linear infinite;
+  opacity: 0.4;
+  z-index: 0;
+}
+
+/* Confetti slowly raining down */
+@keyframes confettiRain {
+  0% {background-position: 0 0, 50px 50px, 100px 0;}
+  100% {background-position: 0 800px, 50px 850px, 100px 800px;}
+}
+
+/* 🎉 MAIN TEXT (direct div) */
+div {
+  position: relative;
+  z-index: 2;
+  font-size: 70px;
+  font-weight: 900;
+  text-align: center;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg,
+    #ff5c7c, #ffb86b, #fff47a, #7ef0a6, #7ad3ff, #b08bff, #ff7ad1);
+  background-size: 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation:
+    gradientShift 6s linear infinite,
+    neonPulse 2s ease-in-out infinite,
+    bounce 1.6s ease-in-out infinite,
+    flashColor 4s linear infinite,
+    shine 3s linear infinite,
+    pop3D 5s ease-in-out infinite;
+  text-shadow: 0 0 10px rgba(255,255,255,0.3), 0 0 25px rgba(255,255,255,0.2);
+  transform-style: preserve-3d;
+}
+
+/* 🌈 Gradient shimmer */
+@keyframes gradientShift {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* 💡 Neon glow pulse */
+@keyframes neonPulse {
+  0%,100% {filter: drop-shadow(0 0 10px #ff00ff) drop-shadow(0 0 25px #00ffff);}
+  50% {filter: drop-shadow(0 0 40px #ff00ff) drop-shadow(0 0 70px #00ffff);}
+}
+
+/* 🎈 Bounce */
+@keyframes bounce {
+  0%,100% {transform: translateY(0) rotateX(0deg);}
+  50% {transform: translateY(-20px) rotateX(5deg);}
+}
+
+/* 🎶 Flash color */
+@keyframes flashColor {
+  0% {color:#ff6b6b;}
+  25% {color:#feca57;}
+  50% {color:#48dbfb;}
+  75% {color:#1dd1a1;}
+  100% {color:#ff9ff3;}
+}
+
+/* ✨ Shine */
+@keyframes shine {
+  from {background-position: 0%;}
+  to {background-position: 200%;}
+}
+
+/* 🧊 3D pop */
+@keyframes pop3D {
+  0%   {transform: translateZ(0px) scale(1) rotateY(0deg);}
+  25%  {transform: translateZ(150px) scale(1.1) rotateY(10deg);}
+  50%  {transform: translateZ(250px) scale(1.2) rotateY(-10deg);}
+  75%  {transform: translateZ(100px) scale(1.05) rotateY(5deg);}
+  100% {transform: translateZ(0px) scale(1) rotateY(0deg);}
+}
+
+/* 🎊 Floating Confetti from Text */
+div::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  background: transparent;
+  box-shadow:
+    -150px -40px #ff5c7c,
+    -110px -60px #ffb86b,
+    -70px  -30px #7ef0a6,
+    -20px  -25px #7ad3ff,
+     30px  -40px #b08bff,
+     70px  -35px #ff7ad1,
+     110px -50px #ffe07a,
+     150px -55px #6ff0d1,
+     190px -60px #ffa1d9,
+     -190px -45px #7afaff;
+  animation: confettiFloat 5s ease-in-out infinite;
+  opacity: 0.8;
+}
+
+/* Floating around in random motion */
+@keyframes confettiFloat {
+  0% {
+    transform: translate(-50%, 0) rotate(0deg) scale(1);
+    opacity: 1;
+  }
+  25% {
+    transform: translate(calc(-50% + 40px), -60px) rotate(45deg) scale(1.1);
+  }
+  50% {
+    transform: translate(calc(-50% - 70px), 40px) rotate(120deg) scale(1.2);
+    opacity: 0.9;
+  }
+  75% {
+    transform: translate(calc(-50% + 20px), 150px) rotate(260deg) scale(1.05);
+  }
+  100% {
+    transform: translate(calc(-50%), 300px) rotate(360deg) scale(0.8);
+    opacity: 0;
+  }
+}
