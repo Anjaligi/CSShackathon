@@ -258,7 +258,128 @@ html, body {
 
 /* Content */
 
+/* ====== KEYFRAMES ====== */
+@keyframes move-background {
+  from {
+    transform: translate3d(0px, 0px, 0px);
+  }
+  to { 
+    transform: translate3d(1000px, 0px, 0px);
+  }
+}
 
+/* ====== BACKGROUND LAYERS ====== */
+.background-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.stars {
+  background: black url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/1231630/stars.png") repeat;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 0;
+}
+
+.twinkling {
+  width: 10000px;
+  height: 100%;
+  background: transparent url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/1231630/twinkling.png") repeat;
+  background-size: 1000px 1000px;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  animation: move-background 70s linear infinite;
+}
+
+.clouds {
+  width: 10000px;
+  height: 100%;
+  background: transparent url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/1231630/clouds_repeat.png") repeat;
+  background-size: 1000px 1000px;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 2;
+  animation: move-background 150s linear infinite;
+}
+
+/* ====== YOUR SECTION CONTENT ====== */
+#hcontainer {
+  position: relative;
+  z-index: 5;
+  color: white;
+  padding: 60px;
+  font-family: Arial, sans-serif;
+}
+
+.home {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.homep .a {
+  font-size: 2.5em;
+  font-weight: bold;
+}
+
+.homep .b {
+  font-size: 1.5em;
+  margin-top: 10px;
+}
+
+.classC {
+  margin-top: 20px;
+}
+
+.c {
+  margin-bottom: 10px;
+  font-size: 1.2em;
+  line-height: 1.5em;
+}
+
+.d {
+  margin-top: 30px;
+  font-size: 1.3em;
+}
+
+#three {
+  color: #ffcc00;
+  font-weight: bold;
+}
+
+.mobimg1 {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.mobimg1 ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.mobimg1 li {
+  font-size: 1.1em;
+}
+
+.phoneimg {
+  margin-top: 20px;
+}
+
+.ra {
+  border-radius: 50%;
+}
 #hcontainer{
   width: 100vw;
   padding-top:120px;
@@ -389,12 +510,80 @@ html, body {
 .pre1{
   padding: 10px;
   margin: 10px;
-  height:400px;
+  height:550px;
   width:300px;
   background-color: white;
   border-radius: 4%;
   box-shadow: 5px 5px 5px rgb(156, 155, 155);
 }
+
+
+
+
+
+
+
+
+
+.en:hover {
+  color: black;
+  background: white;
+  border: 2px solid;
+  border-image: linear-gradient(45deg, red, yellow) 1;
+  border-radius: 10%;
+  box-shadow: 0 0 15px rgba(255,0,0,0.6), 0 0 25px rgba(255,165,0,0.6), 0 0 35px rgba(255,255,0,0.6), 0 0 45px rgba(0,255,0,0.6), 0 0 rgb(212, 255, 0);
+animation: hoverPulse 1s infinite alternate;
+  transform: scale(1.05);
+
+}
+
+.en:hover {
+  color: black; 
+  font-size: 1.1rem;
+}
+
+
+
+@keyframes hoverPulse {
+  0% {
+    transform: scale(1.05);
+    box-shadow: 
+      0 0 15px rgba(255,0,0,0.6),
+      0 0 25px rgba(255,165,0,0.6),
+      0 0 35px rgba(255,255,0,0.6),
+      0 0 45px rgba(0,255,0,0.6),
+      0 0 60px rgba(212,255,0,0.7);
+  }
+  50% {
+    transform: scale(1.08);
+    box-shadow: 
+      0 0 20px rgba(255,0,0,0.7),
+      0 0 30px rgba(255,165,0,0.7),
+      0 0 40px rgba(255,255,0,0.7),
+      0 0 50px rgba(0,255,0,0.7),
+      0 0 70px rgba(212,255,0,0.8);
+  }
+  100% {
+    transform: scale(1.05);
+    box-shadow: 
+      0 0 15px rgba(255,0,0,0.6),
+      0 0 25px rgba(255,165,0,0.6),
+      0 0 35px rgba(255,255,0,0.6),
+      0 0 45px rgba(0,255,0,0.6),
+      0 0 60px rgba(212,255,0,0.7);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
 /* glowing dot */
 .dot{
     display: inline-block;
@@ -534,6 +723,9 @@ html, body {
     flex-wrap: wrap;
     /* object-fit: cover; */
   }
+  .instructor>div{
+    perspective: 1000px;
+  }
   .border-rotate {
   position: relative;
   width: 300px;
@@ -611,6 +803,11 @@ html, body {
   border-bottom-right-radius: 24px;
   color: white;
   background: linear-gradient(to right, rgb(224, 59, 224), rgba(238, 130, 238, 0.671));
+  transition: all;
+  transition-duration: 1s;
+}
+.p2:hover{
+  transform: scale(1.1);
 }
 .instructor>div>.linkedin>a{
   text-decoration: none;
