@@ -899,6 +899,7 @@ animation: hoverPulse 1s infinite alternate;
 .instructor>div>.linkedin>a{
   text-decoration: none;
   color: white;
+  pointer:cursor;
 }
 .instructor>div>.linkedin{
   margin:30px;
