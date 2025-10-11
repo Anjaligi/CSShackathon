@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>STRIKE Animation</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css" >
   </head>
   <body>
@@ -45,26 +45,37 @@
 
         <!-- nav section -->
         <div class="nav">
-          <div class="nav1"><a href="#hcontainer">Home</a></div>
+          <div class="nav1 one"><a href="#hcontainer">Home</a></div>
           <div class="nav1"><a href="#course">Courses</a></div>
           <div class="nav1"><a href="#about">About</a></div>
-          <div class="nav1"><a href="#contact">Contact</a></div>
+          <div class="nav1 four"><a href="#contact">Contact</a></div>
         </div>
         <!-- label button that toggles theme -->
-        <label class="theme-toggle" for="themeSwitch">
-          <span class="slider"></span>
+        <label class="userbut" for="userbutt">
+          <span class="slider"><img id="sl" src="./images (1).jpg"></span>
         </label>
+
+        <div class="user-menu">
+      <button><pre>Login</pre></button>
+      <button><pre>Signup</pre></button>
+      <button class="doublog homebut"><a href="#hcontainer"><pre>Home                          </pre></a></button>
+      <button class="doublog coursebut"><a href="#course"><pre>Courses                       </pre></a></button>
+      <button class="doublog aboutbut"><a href="#about"><pre>About                         </pre></a></button>
+      <button class="doublog contactbut"><a href="#contact"><pre>Contact                       </pre></a></button>
+      </div>
+
       </header>
+         
 
       <main class="content">
         <div id="hcontainer">
           <div class="home">
-            <div>
+            <div class="homep">
               <p class="a">Confused and frustated?</p>
               <p class="b">No Problem you have come to the right place.</p>
             </div>
-            <div>
-              <div class="c">
+            <div class="classC">
+              <div class="c oneC">
                 STRIKE provides premium indepth course of DSA and Gen AI and many more in the future
               </div>
               <div class="c">Live and Recorded, both lectures are provided</div>
@@ -73,9 +84,9 @@
               </div>
               <div class="c">3+ Premium courses on our Coder Army website</div>
             </div>
-            <div class="d">Still thinking 🤔<br> Don't worry if it's your first time<br>Just Strike the Enroll button in Courses section 🔨</div>
+            <div class="d">Still thinking 🤔<br> Don't worry if it's your first time<br><span id="three">Just Strike the Enroll button <span>in Courses section 🔨</span></span></div>
           </div>
-          <div class="home ">
+          <div class="home mobphoto">
             <div class="mobimg">
               <div class="mobimg1">
                 Let' find your preferred course:<br><br><br>
@@ -103,12 +114,13 @@
         <!-- courses section -->
         <div id="course">
           <h2 class="chead">OUR COURSES</h2>
-          <div class="sticker">⚡⚡ STAY TUNED for the STRIKE orientation session on 18th October!! </div>
+          <div class="sticker"><span class="sttext">⚡⚡ STAY TUNED for the STRIKE orientation session on 18th October!! </span></div>
           <div class="premium">
             <div class="pre1">
               <div class="upcoming">Upcoming</div>
               <span class="dot"></span>
               <span style="font-size: 1.7rem; font-weight: 800; font-style: italic; color: red;">DSA</span>
+              <div><img src="dsaimage.png" alt="image" width="270px"></div> 
               <ul class="cd"><li>Beginner Friendly<br></li>
               <li>Recorded Lectures valid for 2 years<br></li>
               <li>Live Classes Monday to Friday<br></li>
@@ -116,7 +128,7 @@
               </ul>
               <div class="enroll">
                 <div class="enroll1" style="background-color: white;">2700</div>
-                <div class="enroll1">Enroll</div>
+                <div class="enroll1 en">Enroll</div>
               </div>
               <div class="sllybus">Syllabus</div>
             </div>
@@ -124,6 +136,7 @@
               <div class="upcoming">Upcoming</div>
               <span class="dot"></span>
               <span style="font-size: 1.7rem; font-weight: 800; font-style: italic; color: red;">Gen AI</span>
+              <div><img src="genaiimage.png" width="270px"></div>
               <ul class="cd"><li>Beginner Friendly<br></li>
               <li>Recorded Lectures valid for 2 years<br></li>
               <li>Live Classes Monday to Friday<br></li>
@@ -131,7 +144,7 @@
               </ul>
               <div class="enroll">
                 <div class="enroll1" style="background-color: white;">2400</div>
-                <div class="enroll1">Enroll</div>
+                <div class="enroll1 en">Enroll</div>
               </div>
               <div class="sllybus">Syllabus</div>
             </div>
@@ -139,6 +152,7 @@
               <div class="upcoming">Upcoming</div>
               <span class="dot"></span>
               <span style="font-size: 1.7rem; font-weight: 800; font-style: italic; color: red;">Combo(DSA+Gen AI)</span>
+              <div><img src="strikeimage.png" alt="image" width="270px" height="150px"></div>
               <ul class="cd"><li>Beginner Friendly<br></li>
               <li>Recorded Lectures valid for 2 years<br></li>
               <li>Live Classes Monday to Friday<br></li>
@@ -146,12 +160,13 @@
               </ul>
               <div class="enroll">
                 <div class="enroll1" style="background-color: white;">4500</div>
-                <div class="enroll1">Enroll</div>
+                <div class="enroll1 en"><span>Enroll</span></div>
               </div>
               <div class="sllybus">Syllabus</div>
             </div>
             </div>
-            <a href="" target="_blank"><h4 style="text-align: center;"><br>Explore all Courses</h4></a>
+            <br>
+            <a href="" target="_blank" class="hexp"><h4 id="h4explore" style="text-align: center;">Explore all Courses</h4></a>
             <!-- Free courses -->
           <h2 style="font-weight: 800; margin: 20px;text-align: center;">You can also explore some free courses on our <a href="https://www.youtube.com/@CoderArmy9" target="_blank" alt="Coder Army" style="text-decoration: none;">Coder Army</a> You Tube channel</h2>
           <div class="free">
@@ -178,7 +193,7 @@
       <!-- About Section -->
       <div id="about">
         
-        <div class="text2" style="font-family:BBH+Sans+Hegarty;font-size: 4.7rem;font-weight: 800;color:rgba(142, 57, 221, 0.438)" >Meet Your Instructor</div>
+        <div class="text2 texts2" style="font-family:BBH+Sans+Hegarty;font-size: 4.7rem;font-weight: 800;color:rgba(142, 57, 221, 0.438)" >Meet Your Instructor</div>
         <div class="text2 " style="font-family:BBH+Sans+Hegarty;font-size: 1.2rem;font-weight: 600;margin: 20px; ">Learn from industry experts with real-world experience and proven track records</div>
         <div class="slider">
           <div class="slides">
@@ -226,12 +241,12 @@
           <div class="reason">
             <div class="video"><iframe src="https://www.youtube.com/embed/bRhy1t3kd9M"></iframe></div>
             <div class="description">
-              <div>In-depth Concept Coverage</div>
-              <div>Structured DSA & Interview Preparation</div>
-              <div>Generative AI Projects & Labs</div>
-              <div>Mentor Reviews & Code Feedback</div>
-              <div>Mock Interviews & Career Guidance</div>
-              <div>Certificate & Placement Assistance</div>
+              <div class="des des1">In-depth Concept Coverage</div>
+              <div class="des des2">Structured DSA & Interview Preparation</div>
+              <div class="des des3">Generative AI Projects & Labs</div>
+              <div class="des des4">Mentor Reviews & Code Feedback</div>
+              <div class="des des5">Mock Interviews & Career Guidance</div>
+              <div class="des des6">Certificate & Placement Assistance</div>
             </div>
           </div>
         </div>
@@ -251,7 +266,7 @@
       <!-- Contact Section -->
       <div id=contact>
         <div class="c1">
-          <div>
+          <div class="getintouch">
             <span>Get In </span>
             <span>Touch</span>
           </div>
@@ -290,7 +305,7 @@
             </form>
           </div>
         </div>
-        <div class="c2"><img src="https://img.freepik.com/free-psd/contact-us-label-illustration_23-2151600822.jpg?semt=ais_hybrid&w=740&q=80" alt="image" height="400px" width="300px"></div>
+        <div class="c2"><img src="contactimage.jpg" alt="image" height="300px" width="300px"></div>
       </div>
       <div class="movlog">
         <div class="shimmer">STRIKE</div>
@@ -299,38 +314,38 @@
     </main>
 
     <footer> 
-      <div>
-        <div>
+      <div class="footlink">
+        <div class=" ft strikefoot">
           <div>STRIKE</div>
-          <div>A community of coders, making the world a better place through technology and education.</div>
+          <div class="pf">A community of coders, making the world a better place through technology and education.</div>
           <div>
             <a href="https://whatsapp.com/channel/0029Va6H0tbHVvTbcuT99Y1f">📱</a>
-            <a href="https://www.youtube.com/@CoderArmy9">▶️</a>
+            <a href="https://www.youtube.com/@CoderArmy9">▶</a>
             <a href="https://www.linkedin.com/company/coderarmy/">🔗</a>
           </div>
         </div>
 
-        <div>
+        <div class="ft quickfoot">
           <div>Quick Links</div>
-          <div><a href="#hcontainer">Home</a></div>
-          <div><a href="#about">About Us</a></div>
-          <div><a href="#course">Courses</a></div>
-          <div><a href="#contact">Contact Us</a></div>
+          <div class="lf"><a href="#hcontainer">Home</a></div>
+          <div class="lf"><a href="#about">About Us</a></div>
+          <div class="lf"><a href="#course">Courses</a></div>
+          <div class="lf"><a href="#contact">Contact Us</a></div>
         </div>
 
-        <div>
+        <div class="ft companyfoot">
           <div>Company</div>
-          <div><a href="terms.html">Terms & Conditions</a></div>
-           <div><a href="privacy.html">Privacy Policy</a></div>
+          <div>Terms & Conditions</div>
+           <div>Privacy Policy</div>
         </div>
 
-        <div>
+        <div class="ft connectedfoot">
           <div>Stay Connected</div>
-          <div>Don't let your dreams stay dreams. Build your skills with us and turn them into reality.</div>
+          <div class="pf">Don't let your dreams stay dreams. Build your skills with us and turn them into reality.</div>
         </div>
       </div>
       <hr/>
       <div style="color: yellowgreen;">Copyright © 2025 by CoderArmy | All Rights Reserved.</div>
     </footer>
-  </body>
+  </body>
 </html>
